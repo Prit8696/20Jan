@@ -10,6 +10,7 @@ public class First_Java_Program {
 		int b = 10;
 		System.out.println(b);
 		amethod();
+		System.out.println("hello");
 	}
 
 	public static void amethod() {
